@@ -1,0 +1,627 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Web\\Web3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|d:\\web\\web3\\web3\\areas\\admin\\views\\categories\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|solutionrelative:web3\\areas\\admin\\views\\categories\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|d:\\web\\web3\\web3\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|solutionrelative:web3\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|d:\\web\\web3\\web3\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|solutionrelative:web3\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|d:\\web\\web3\\web3\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|solutionrelative:web3\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|d:\\web\\web3\\web3\\areas\\admin\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|solutionrelative:web3\\areas\\admin\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|d:\\web\\web3\\web3\\views\\cart\\receipt.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|solutionrelative:web3\\views\\cart\\receipt.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|d:\\web\\web3\\web3\\views\\cart\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|solutionrelative:web3\\views\\cart\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|d:\\web\\web3\\web3\\views\\cart\\cart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|solutionrelative:web3\\views\\cart\\cart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|d:\\web\\web3\\web3\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|solutionrelative:web3\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|d:\\web\\web3\\web3\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|solutionrelative:web3\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|d:\\web\\web3\\web3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|solutionrelative:web3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|d:\\web\\web3\\web3\\views\\product\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|solutionrelative:web3\\views\\product\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|d:\\web\\web3\\web3\\models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|solutionrelative:web3\\models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|d:\\web\\web3\\web3\\areas\\admin\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|solutionrelative:web3\\areas\\admin\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|d:\\web\\web3\\web3\\areas\\admin\\views\\categories\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|solutionrelative:web3\\areas\\admin\\views\\categories\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|d:\\web\\web3\\web3\\areas\\admin\\views\\categories\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|solutionrelative:web3\\areas\\admin\\views\\categories\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|d:\\web\\web3\\web3\\areas\\admin\\views\\categories\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|solutionrelative:web3\\areas\\admin\\views\\categories\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|d:\\web\\web3\\web3\\areas\\admin\\views\\categories\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|solutionrelative:web3\\areas\\admin\\views\\categories\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|d:\\web\\web3\\web3\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|solutionrelative:web3\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|d:\\web\\web3\\web3\\areas\\admin\\views\\products\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|solutionrelative:web3\\areas\\admin\\views\\products\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|d:\\web\\web3\\web3\\areas\\admin\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|solutionrelative:web3\\areas\\admin\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|d:\\web\\web3\\web3\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|solutionrelative:web3\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|d:\\web\\web3\\web3\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|solutionrelative:web3\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|d:\\web\\web3\\web3\\views\\user\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|solutionrelative:web3\\views\\user\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|d:\\web\\web3\\web3\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|solutionrelative:web3\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|d:\\web\\web3\\web3\\areas\\identity\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|solutionrelative:web3\\areas\\identity\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|d:\\web\\web3\\web3\\views\\user\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|solutionrelative:web3\\views\\user\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|d:\\web\\web3\\web3\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|solutionrelative:web3\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|d:\\web\\web3\\web3\\models\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|solutionrelative:web3\\models\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|d:\\web\\web3\\web3\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|solutionrelative:web3\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|d:\\web\\web3\\web3\\migrations\\20251224081002_updateuser1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|solutionrelative:web3\\migrations\\20251224081002_updateuser1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|d:\\web\\web3\\web3\\appdata\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|solutionrelative:web3\\appdata\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|d:\\web\\web3\\web3\\appdata\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|solutionrelative:web3\\appdata\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|d:\\web\\web3\\web3\\views\\shared\\components\\category\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|solutionrelative:web3\\views\\shared\\components\\category\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|d:\\web\\web3\\web3\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|solutionrelative:web3\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|d:\\web\\web3\\web3\\migrations\\20251224080751_updateuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|solutionrelative:web3\\migrations\\20251224080751_updateuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|d:\\web\\web3\\web3\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21592930-728D-4248-8DC9-1F49B227A099}|Web3\\Web3.csproj|solutionrelative:web3\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{fbcae063-e2c0-4ab1-a516-996ea3dafb72}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Web\\Web3\\Web3\\Areas\\Admin\\Views\\Categories\\Create.cshtml",
+              "RelativeDocumentMoniker": "Web3\\Areas\\Admin\\Views\\Categories\\Create.cshtml",
+              "ToolTip": "D:\\Web\\Web3\\Web3\\Areas\\Admin\\Views\\Categories\\Create.cshtml",
+              "RelativeToolTip": "Web3\\Areas\\Admin\\Views\\Categories\\Create.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-27T08:22:43.647Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Category.cs",
+              "DocumentMoniker": "D:\\Web\\Web3\\Web3\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "Web3\\Models\\Category.cs",
+              "ToolTip": "D:\\Web\\Web3\\Web3\\Models\\Category.cs",
+              "RelativeToolTip": "Web3\\Models\\Category.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAGBiwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T08:22:24.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "D:\\Web\\Web3\\Web3\\Areas\\Admin\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "Web3\\Areas\\Admin\\Controllers\\ProductsController.cs",
+              "ToolTip": "D:\\Web\\Web3\\Web3\\Areas\\Admin\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "Web3\\Areas\\Admin\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAIcAAAAAAAAAAAAswKUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T09:34:08.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\Web\\Web3\\Web3\\Areas\\Admin\\Views\\Categories\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Web3\\Areas\\Admin\\Views\\Categories\\Edit.cshtml",
+              "ToolTip": "D:\\Web\\Web3\\Web3\\Areas\\Admin\\Views\\Categories\\Edit.cshtml",
+              "RelativeToolTip": "Web3\\Areas\\Admin\\Views\\Categories\\Edit.cshtml",
+              "ViewState": "AgIAAGgAAAAAAAAAAABRwGsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-25T09:54:22.746Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Web\\Web3\\Web3\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Web3\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\Web\\Web3\\Web3\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Web3\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-25T05:29:54.435Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "D:\\Web\\Web3\\Web3\\Areas\\Admin\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "Web3\\Areas\\Admin\\Controllers\\CategoriesController.cs",
+              "ToolTip": "D:\\Web\\Web3\\Web3\\Areas\\Admin\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "Web3\\Areas\\Admin\\Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAAJYAAAAAAAAAAABlwDEAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T09:26:57.962Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Receipt.cshtml",
+              "DocumentMoniker": "D:\\Web\\Web3\\Web3\\Views\\Cart\\Receipt.cshtml",
+              "RelativeDocumentMoniker": "Web3\\Views\\Cart\\Receipt.cshtml",
+              "ToolTip": "D:\\Web\\Web3\\Web3\\Views\\Cart\\Receipt.cshtml",
+              "RelativeToolTip": "Web3\\Views\\Cart\\Receipt.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-25T10:52:08.173Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Checkout.cshtml",
+              "DocumentMoniker": "D:\\Web\\Web3\\Web3\\Views\\Cart\\Checkout.cshtml",
+              "RelativeDocumentMoniker": "Web3\\Views\\Cart\\Checkout.cshtml",
+              "ToolTip": "D:\\Web\\Web3\\Web3\\Views\\Cart\\Checkout.cshtml",
+              "RelativeToolTip": "Web3\\Views\\Cart\\Checkout.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAABMAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-25T10:51:59.071Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Cart.cshtml",
+              "DocumentMoniker": "D:\\Web\\Web3\\Web3\\Views\\Cart\\Cart.cshtml",
+              "RelativeDocumentMoniker": "Web3\\Views\\Cart\\Cart.cshtml",
+              "ToolTip": "D:\\Web\\Web3\\Web3\\Views\\Cart\\Cart.cshtml",
+              "RelativeToolTip": "Web3\\Views\\Cart\\Cart.cshtml",
+              "ViewState": "AgIAADEAAAAAAAAAAAAwwF8AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-25T10:36:23.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\Web\\Web3\\Web3\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Web3\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\Web\\Web3\\Web3\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Web3\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T11:59:02.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "D:\\Web\\Web3\\Web3\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "Web3\\Controllers\\CartController.cs",
+              "ToolTip": "D:\\Web\\Web3\\Web3\\Controllers\\CartController.cs",
+              "RelativeToolTip": "Web3\\Controllers\\CartController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD8AAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T10:40:17.014Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\Web\\Web3\\Web3\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Web3\\Controllers\\UserController.cs",
+              "ToolTip": "D:\\Web\\Web3\\Web3\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Web3\\Controllers\\UserController.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T05:15:47.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Web\\Web3\\Web3\\Views\\Cart\\Index.cshtml",
+              "RelativeDocumentMoniker": "Web3\\Views\\Cart\\Index.cshtml",
+              "ToolTip": "D:\\Web\\Web3\\Web3\\Views\\Cart\\Index.cshtml",
+              "RelativeToolTip": "Web3\\Views\\Cart\\Index.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAACgAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-25T10:43:47.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Detail.cshtml",
+              "DocumentMoniker": "D:\\Web\\Web3\\Web3\\Views\\Product\\Detail.cshtml",
+              "RelativeDocumentMoniker": "Web3\\Views\\Product\\Detail.cshtml",
+              "ToolTip": "D:\\Web\\Web3\\Web3\\Views\\Product\\Detail.cshtml",
+              "RelativeToolTip": "Web3\\Views\\Product\\Detail.cshtml",
+              "ViewState": "AgIAAH8AAAAAAAAAAAAwwAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-24T00:53:17.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Web\\Web3\\Web3\\Program.cs",
+              "RelativeDocumentMoniker": "Web3\\Program.cs",
+              "ToolTip": "D:\\Web\\Web3\\Web3\\Program.cs",
+              "RelativeToolTip": "Web3\\Program.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAYwDAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T08:09:11.353Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Cart.cs",
+              "DocumentMoniker": "D:\\Web\\Web3\\Web3\\Models\\Cart.cs",
+              "RelativeDocumentMoniker": "Web3\\Models\\Cart.cs",
+              "ToolTip": "D:\\Web\\Web3\\Web3\\Models\\Cart.cs",
+              "RelativeToolTip": "Web3\\Models\\Cart.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T10:30:22.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Web\\Web3\\Web3\\Areas\\Admin\\Views\\Categories\\Index.cshtml",
+              "RelativeDocumentMoniker": "Web3\\Areas\\Admin\\Views\\Categories\\Index.cshtml",
+              "ToolTip": "D:\\Web\\Web3\\Web3\\Areas\\Admin\\Views\\Categories\\Index.cshtml",
+              "RelativeToolTip": "Web3\\Areas\\Admin\\Views\\Categories\\Index.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAABRwAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-25T09:31:40.182Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\Web\\Web3\\Web3\\Areas\\Admin\\Views\\Categories\\Details.cshtml",
+              "RelativeDocumentMoniker": "Web3\\Areas\\Admin\\Views\\Categories\\Details.cshtml",
+              "ToolTip": "D:\\Web\\Web3\\Web3\\Areas\\Admin\\Views\\Categories\\Details.cshtml",
+              "RelativeToolTip": "Web3\\Areas\\Admin\\Views\\Categories\\Details.cshtml",
+              "ViewState": "AgIAAFEAAAAAAAAAAABRwAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-25T09:57:26.939Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\Web\\Web3\\Web3\\Areas\\Admin\\Views\\Categories\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Web3\\Areas\\Admin\\Views\\Categories\\Delete.cshtml",
+              "ToolTip": "D:\\Web\\Web3\\Web3\\Areas\\Admin\\Views\\Categories\\Delete.cshtml",
+              "RelativeToolTip": "Web3\\Areas\\Admin\\Views\\Categories\\Delete.cshtml",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAADwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-25T09:57:39.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "D:\\Web\\Web3\\Web3\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "Web3\\Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "D:\\Web\\Web3\\Web3\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "Web3\\Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAABwAAAAAAAAAAAAwwDAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-25T08:22:49.78Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\Web\\Web3\\Web3\\Areas\\Admin\\Views\\Products\\Details.cshtml",
+              "RelativeDocumentMoniker": "Web3\\Areas\\Admin\\Views\\Products\\Details.cshtml",
+              "ToolTip": "D:\\Web\\Web3\\Web3\\Areas\\Admin\\Views\\Products\\Details.cshtml",
+              "RelativeToolTip": "Web3\\Areas\\Admin\\Views\\Products\\Details.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAACgAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-25T09:39:03.161Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Web\\Web3\\Web3\\Areas\\Admin\\Views\\Products\\Index.cshtml",
+              "RelativeDocumentMoniker": "Web3\\Areas\\Admin\\Views\\Products\\Index.cshtml",
+              "ToolTip": "D:\\Web\\Web3\\Web3\\Areas\\Admin\\Views\\Products\\Index.cshtml",
+              "RelativeToolTip": "Web3\\Areas\\Admin\\Views\\Products\\Index.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAC8AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-25T09:37:55.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\Web\\Web3\\Web3\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Web3\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\Web\\Web3\\Web3\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Web3\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAAAHIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-25T09:35:27.964Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Register.cshtml.cs",
+              "DocumentMoniker": "D:\\Web\\Web3\\Web3\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeDocumentMoniker": "Web3\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ToolTip": "D:\\Web\\Web3\\Web3\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeToolTip": "Web3\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ViewState": "AgIAAKMAAAAAAAAAAAAcwKkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T05:39:29.373Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\Web\\Web3\\Web3\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Web3\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\Web\\Web3\\Web3\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Web3\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAJYAAAAAAAAAAAAgwHIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-24T01:39:35.713Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\Web\\Web3\\Web3\\Views\\User\\Login.cshtml",
+              "RelativeDocumentMoniker": "Web3\\Views\\User\\Login.cshtml",
+              "ToolTip": "D:\\Web\\Web3\\Web3\\Views\\User\\Login.cshtml",
+              "RelativeToolTip": "Web3\\Views\\User\\Login.cshtml",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAUwCAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-25T08:07:10.329Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "D:\\Web\\Web3\\Web3\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "Web3\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ToolTip": "D:\\Web\\Web3\\Web3\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeToolTip": "Web3\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-25T05:17:06.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "D:\\Web\\Web3\\Web3\\Views\\User\\Register.cshtml",
+              "RelativeDocumentMoniker": "Web3\\Views\\User\\Register.cshtml",
+              "ToolTip": "D:\\Web\\Web3\\Web3\\Views\\User\\Register.cshtml",
+              "RelativeToolTip": "Web3\\Views\\User\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-25T06:06:49.941Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Login.cshtml.cs",
+              "DocumentMoniker": "D:\\Web\\Web3\\Web3\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeDocumentMoniker": "Web3\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "ToolTip": "D:\\Web\\Web3\\Web3\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeToolTip": "Web3\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T08:12:46.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\Web\\Web3\\Web3\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Web3\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ToolTip": "D:\\Web\\Web3\\Web3\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeToolTip": "Web3\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAE4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-25T08:13:38.183Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "RegisterViewModel.cs",
+              "DocumentMoniker": "D:\\Web\\Web3\\Web3\\Models\\RegisterViewModel.cs",
+              "RelativeDocumentMoniker": "Web3\\Models\\RegisterViewModel.cs",
+              "ToolTip": "D:\\Web\\Web3\\Web3\\Models\\RegisterViewModel.cs",
+              "RelativeToolTip": "Web3\\Models\\RegisterViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T05:15:50.436Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "20251224081002_UpdateUser1.cs",
+              "DocumentMoniker": "D:\\Web\\Web3\\Web3\\Migrations\\20251224081002_UpdateUser1.cs",
+              "RelativeDocumentMoniker": "Web3\\Migrations\\20251224081002_UpdateUser1.cs",
+              "ToolTip": "D:\\Web\\Web3\\Web3\\Migrations\\20251224081002_UpdateUser1.cs",
+              "RelativeToolTip": "Web3\\Migrations\\20251224081002_UpdateUser1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T08:10:02.608Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "AppDBContext.cs",
+              "DocumentMoniker": "D:\\Web\\Web3\\Web3\\AppData\\AppDBContext.cs",
+              "RelativeDocumentMoniker": "Web3\\AppData\\AppDBContext.cs",
+              "ToolTip": "D:\\Web\\Web3\\Web3\\AppData\\AppDBContext.cs",
+              "RelativeToolTip": "Web3\\AppData\\AppDBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T08:08:30.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "20251224080751_UpdateUser.cs",
+              "DocumentMoniker": "D:\\Web\\Web3\\Web3\\Migrations\\20251224080751_UpdateUser.cs",
+              "RelativeDocumentMoniker": "Web3\\Migrations\\20251224080751_UpdateUser.cs",
+              "ToolTip": "D:\\Web\\Web3\\Web3\\Migrations\\20251224080751_UpdateUser.cs",
+              "RelativeToolTip": "Web3\\Migrations\\20251224080751_UpdateUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T08:07:52.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "AppUser.cs",
+              "DocumentMoniker": "D:\\Web\\Web3\\Web3\\AppData\\AppUser.cs",
+              "RelativeDocumentMoniker": "Web3\\AppData\\AppUser.cs",
+              "ToolTip": "D:\\Web\\Web3\\Web3\\AppData\\AppUser.cs",
+              "RelativeToolTip": "Web3\\AppData\\AppUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T07:59:46.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\Web\\Web3\\Web3\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Web3\\Models\\Product.cs",
+              "ToolTip": "D:\\Web\\Web3\\Web3\\Models\\Product.cs",
+              "RelativeToolTip": "Web3\\Models\\Product.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAIA2wBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T01:18:34.458Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Default.cshtml",
+              "DocumentMoniker": "D:\\Web\\Web3\\Web3\\Views\\Shared\\Components\\Category\\Default.cshtml",
+              "RelativeDocumentMoniker": "Web3\\Views\\Shared\\Components\\Category\\Default.cshtml",
+              "ToolTip": "D:\\Web\\Web3\\Web3\\Views\\Shared\\Components\\Category\\Default.cshtml",
+              "RelativeToolTip": "Web3\\Views\\Shared\\Components\\Category\\Default.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-24T00:48:58.807Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

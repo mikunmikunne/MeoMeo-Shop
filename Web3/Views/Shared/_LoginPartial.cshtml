@@ -1,0 +1,48 @@
+﻿@using Microsoft.AspNetCore.Identity
+@using Web3.AppData 
+@inject SignInManager<AppUser> SignInManager
+@inject UserManager<AppUser> UserManager
+
+@functions {
+    private string ShortName(string? userName)
+    {
+        if (string.IsNullOrEmpty(userName)) return string.Empty;
+        var idx = userName.IndexOf('@');
+        return idx > 0 ? userName.Substring(0, idx) : userName;
+    }
+}
+
+<div class="row px-xl-5">
+    <div class="col-12">
+        @if (SignInManager.IsSignedIn(User))
+        {
+            var rawName = UserManager.GetUserName(User);
+            <nav class="breadcrumb bg-light mb-3">
+                <span class="breadcrumb-item text-dark">Hello @ShortName(rawName)!</span>
+                <a class="breadcrumb-item text-dark" href="#">My Account</a>
+                <a class="breadcrumb-item text-dark" href="#">My Wishlist</a>
+                <a class="breadcrumb-item text-dark" href="#">Checkout</a>
+                <form id="logoutForm" class="d-inline" asp-area="" asp-action="Logout" asp-controller="User" method="post" asp-route-returnUrl="@Url.Action("Index", "Home", new { area = "" })">
+                    <button type="submit" class="btn btn-link text-dark p-0">Logout</button>
+                </form>
+            </nav>
+        }
+        else
+        {
+            <nav class="breadcrumb bg-light mb-3">
+                <a class="breadcrumb-item text-dark" asp-controller="User" asp-action="Register">Register</a>
+                <a class="breadcrumb-item text-dark" asp-controller="User" asp-action="Login">Login</a>
+            </nav>
+        }
+    </div>
+</div>
+
+<div class="row px-xl-5">
+    <div class="col-12">
+        <nav class="breadcrumb bg-light mb-30">
+            <a class="breadcrumb-item text-dark" href="#">Home</a>
+            <a class="breadcrumb-item text-dark" href="#">Shop</a>
+            <span class="breadcrumb-item active">Shop List</span>
+        </nav>
+    </div>
+</div>

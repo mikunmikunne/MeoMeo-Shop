@@ -1,0 +1,28 @@
+@{
+    ViewData["Title"] = "Receipt";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container-fluid">
+    <div class="row px-xl-5">
+        <div class="col-12">
+            <nav class="breadcrumb bg-light mb-30">
+                <a class="breadcrumb-item text-dark" asp-controller="Home" asp-action="Index">Home</a>
+                <a class="breadcrumb-item text-dark" asp-controller="Cart" asp-action="Index">Cart</a>
+                <span class="breadcrumb-item active">Receipt</span>
+            </nav>
+        </div>
+    </div>
+</div>
+
+<div class="container-fluid">
+    <div class="row px-xl-5 justify-content-center">
+        <div class="col-lg-8">
+            <div class="panel bg-white p-4 mb-4" style="border:2px solid #f1c40f; border-radius:6px; text-align:center;">
+                <h3 style="color:#f1c40f;">Thanks for buy!</h3>
+               
+                <a asp-controller="Home" asp-action="Index" class="btn btn-primary">Back to Home</a>
+            </div>
+        </div>
+    </div>
+</div>

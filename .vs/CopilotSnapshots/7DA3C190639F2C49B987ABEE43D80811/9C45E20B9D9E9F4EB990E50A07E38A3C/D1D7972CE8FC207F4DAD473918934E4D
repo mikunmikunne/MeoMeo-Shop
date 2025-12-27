@@ -1,0 +1,112 @@
+﻿@model Web3.Models.Category
+
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Details</title>
+    <style>
+        .panel {
+            background-color: #ffffff;
+            border: 2px solid #f1c40f; /* yellow border */
+            padding: 20px;
+            border-radius: 6px;
+            max-width: 720px;
+            margin: 28px auto;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+        }
+        .panel h4 {
+            color: #f1c40f; /* yellow title */
+            text-align: center;
+            margin-top: 0;
+            font-weight: 700;
+        }
+        .info-table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0 12px;
+            margin-top: 12px;
+        }
+        .info-table td {
+            vertical-align: middle;
+            padding: 8px 10px;
+        }
+        .label-cell {
+            width: 35%;
+            text-align: right;
+            padding-right: 14px;
+            font-weight: 600;
+            color: #333;
+        }
+        .value-cell {
+            text-align: center;
+        }
+        .actions {
+            text-align: center;
+            margin-top: 14px;
+        }
+        .back-link {
+            display: inline-block;
+            margin-top: 12px;
+            color: #333;
+            text-decoration: none;
+        }
+        .btn-secondary {
+            min-width: 110px;
+        }
+    </style>
+</head>
+<body>
+    <div class="panel">
+        <h4>Chi tiết danh mục</h4>
+        <hr />
+        <table class="info-table" role="presentation" aria-labelledby="details-category">
+            <tr>
+                <td class="label-cell">@Html.DisplayNameFor(model => model.Name)</td>
+                <td class="value-cell">@Html.DisplayFor(model => model.Name)</td>
+            </tr>
+            <tr>
+                <td class="label-cell">@Html.DisplayNameFor(model => model.Description)</td>
+                <td class="value-cell">@Html.DisplayFor(model => model.Description)</td>
+            </tr>
+            <tr>
+                <td class="label-cell">@Html.DisplayNameFor(model => model.Slug)</td>
+                <td class="value-cell">@Html.DisplayFor(model => model.Slug)</td>
+            </tr>
+            <tr>
+                <td class="label-cell">@Html.DisplayNameFor(model => model.ImageUrl)</td>
+                <td class="value-cell">@if(!string.IsNullOrEmpty(Model?.ImageUrl)){<img src="@Model.ImageUrl" style="max-width:160px;"/>} else {<span>-</span>}</td>
+            </tr>
+            <tr>
+                <td class="label-cell">@Html.DisplayNameFor(model => model.IsActive)</td>
+                <td class="value-cell">@Html.DisplayFor(model => model.IsActive)</td>
+            </tr>
+            <tr>
+                <td class="label-cell">@Html.DisplayNameFor(model => model.SortOrder)</td>
+                <td class="value-cell">@Html.DisplayFor(model => model.SortOrder)</td>
+            </tr>
+            <tr>
+                <td class="label-cell">@Html.DisplayNameFor(model => model.MetaTitle)</td>
+                <td class="value-cell">@Html.DisplayFor(model => model.MetaTitle)</td>
+            </tr>
+            <tr>
+                <td class="label-cell">@Html.DisplayNameFor(model => model.MetaDescription)</td>
+                <td class="value-cell">@Html.DisplayFor(model => model.MetaDescription)</td>
+            </tr>
+            <tr>
+                <td class="label-cell">@Html.DisplayNameFor(model => model.CreatedAt)</td>
+                <td class="value-cell">@Html.DisplayFor(model => model.CreatedAt)</td>
+            </tr>
+        </table>
+
+        <div class="actions">
+            <a asp-action="Edit" asp-route-id="@Model?.Id" class="btn btn-secondary" style="margin-right:8px;">Sửa</a>
+            <a asp-action="Index" class="back-link">Quay lại danh sách</a>
+        </div>
+    </div>
+</body>
+</html>
